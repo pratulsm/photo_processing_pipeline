@@ -59,3 +59,14 @@
     * Intuitive UI design
     * Error handling with clear messages
     * Progress indicators for long operations
+
+## Hardware Optimization
+
+* **CPU Optimization:**
+    * Leverage multi-threading capabilities of Ryzen 5700x for parallel processing.
+
+* **Memory Optimization:**
+    * Optimize memory usage to utilize 64 GB DDR4 3200MHz RAM efficiently.
+
+* **GPU Optimization:**
+    * Utilize RTX2070's CUDA cores for GPU-accelerated tasks, ensuring VRAM usage stays within 8GB.

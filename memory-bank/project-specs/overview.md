@@ -7,24 +7,34 @@
 * **Key Features:**
     * AI-powered image quality assessment
     * Similar image grouping and comparison
-    * Automated directory organization by date/time
+    * Tree-view based OneDrive folder navigation
+    * Mirror-structure preservation in output directory
     * Streamlit-based user interface for photo management
-    * Batch renaming and organization tools
-    * GIF creation from similar image groups
+    * Smart photo relocation instead of deletion
     * SQLite3 database for metadata storage
     * Image similarity scoring and grouping
+    * Directory-by-directory processing workflow
 
 ## Technology Stack
 
-* **Frontend:** Streamlit (Python-based UI framework)
+* **Frontend:** 
+    * Streamlit (Python-based UI framework)
+    * streamlit-tree-select for directory navigation
+    * streamlit_option_menu for enhanced UI navigation
+
 * **Backend:** Python
-    * Image Processing: OpenCV, Pillow
+    * Image Processing: OpenCV, Pillow, imagehash
     * AI/ML: TensorFlow/PyTorch for image quality assessment
     * Database: SQLite3
+    * Cloud Integration: O365/onedrivesdk for OneDrive
+
 * **Core Libraries:**
     * numpy for numerical operations
     * pandas for data manipulation
-    * scikit-image for additional image processing
+    * pathlib for cross-platform path operations
+    * watchdog for directory monitoring
+    * exif for metadata extraction
+    * dlib for advanced image analysis
 
 ## Objectives & Goals
 

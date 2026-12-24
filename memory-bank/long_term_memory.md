@@ -157,6 +157,21 @@ N/A
 **Related Pull Request:** [Link to PR when created]
 ---
 
-### Future Tasks / Backlog
+### Compressed Document Summaries
 
-*(No tasks in the backlog yet.)*
+- **Task ID:** `TASK-001` (Initial Project Setup and CI/CD Pipeline)
+  - **Summary:** Establishes foundational project structure and automated CI/CD pipeline. Key actions include creating directory structure, initializing Git, setting up `main` and `develop` branches, and implementing GitHub Actions workflow. Outcome: Project is ready for development with automated testing and deployment pipelines.
+
+- **Task ID:** `TASK-002` (CLI Directory Structure and Basic Operations)
+  - **Summary:** Implements core CLI functionality for directory operations and basic file handling. Key actions include command line argument parsing, OneDrive directory tree traversal, and mirror directory structure creation. Outcome: Provides a command-line interface for directory operations and file handling.
+
+- **Task ID:** `TASK-003` (Streamlit UI Core Implementation)
+  - **Summary:** Implements the Streamlit UI with directory tree view and basic navigation. Key actions include creating directory tree view component, input/output directory selection UI, and directory navigation and browsing. Outcome: Provides a user-friendly interface for photo management with directory tree navigation.
+
+- **Task ID:** `TASK-004` (Image Processing Pipeline Implementation)
+  - **Summary:** Implements the core image processing pipeline with quality assessment and similarity detection. Key actions include image quality assessment, image similarity detection, metadata extraction, and processing queue management. Outcome: Enables automated image processing and organization with quality assessment and similarity detection.
+
+- **Task ID:** `TASK-005` (Database and State Management)
+  - **Summary:** Implements database schema and operations for tracking processed images and maintaining state. Key actions include database schema implementation, CRUD operations for image metadata, and processing state tracking. Outcome: Provides a robust database for storing image metadata and processing state.
+
+### Future Tasks /
